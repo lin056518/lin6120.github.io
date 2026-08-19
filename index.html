@@ -1,0 +1,32 @@
+   <head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>网站</title>
+<style>
+   .circle{
+    width:20px;
+    height:20px;
+    background:red;
+    border-radius:50%;
+    margin:0 3px;
+    animation: blink 1.2s infinite ease-in-out both;
+}
+.circle:nth-child(1){animation-delay: -0.32s;}
+.circle:nth-child(2){animation-delay: -0.16s;}
+@keyframes blink {
+    0%, 80%, 100% { transform: scale(0); }
+    40% { transform: scale(1); }
+}
+   .box{
+      display:flex;
+      justify-content:center;
+      margin-top:50px;
+   }
+</style>
+</head>
+<body>
+   <div class="box">
+   <div class="circle"></div>
+   <div class="circle"style="background:orange"></div>
+   <div class="circle"style="background:green"></div>
+   </div>
+</body>
